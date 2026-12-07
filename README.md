@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:8B5CF6&height=200&section=header&text=Tebby&fontSize=80&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Tebby" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Founder+de+Obicraft+Network;Founder+de+Tebby+Services+S.L;Full-stack+developer;Dise%C3%B1o+texture+packs+para+Minecraft" alt="Founder de Obicraft Network · Founder de Tebby Services S.L" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Founder+@+Tenebris;Founder+@+Tebby+Services+S.L;Full-stack+developer;Dise%C3%B1o+texture+packs+para+Minecraft" alt="Founder @Tenebris · Founder @Tebby Services S.L" />
 
 <img src="https://hits.sh/github.com/TebTheFurr.svg?label=Visitas&color=8b5cf6&labelColor=1a1b27&style=flat-square" alt="Visitas al perfil" />
 
@@ -10,7 +10,7 @@
 
 ## 👋 Sobre mí
 
-- 🎮 Founder de **[Obicraft Network](https://obicraft.eu)**
+- 🎮 Founder de **Tenebris**
 - 🏢 Founder de **Tebby Services S.L**
 - 💻 Full-stack: me muevo por casi cualquier lenguaje de frontend y backend, además de Java
 - 🎨 Diseño texture packs para Minecraft
@@ -47,20 +47,6 @@
 
 </div>
 
-## 🎮 Mi servidor
-
-<div align="center">
-
-<a href="https://obicraft.eu"><img src="https://api.mcstatus.io/v2/widget/java/mc.obicraft.eu" alt="Estado de Obicraft Network en directo" /></a>
-
-**Obicraft Network** · network de Minecraft con modalidades únicas y comunidad activa
-
-<img src="https://img.shields.io/badge/IP-mc.obicraft.eu-8B5CF6?style=for-the-badge&labelColor=1A1B27" alt="IP: mc.obicraft.eu" />
-<img src="https://img.shields.io/badge/Versiones-1.21_--_26.2-8B5CF6?style=for-the-badge&labelColor=1A1B27" alt="Versiones 1.19.x - 1.21.x" />
-<a href="https://obicraft.eu"><img src="https://img.shields.io/badge/Web-obicraft.eu-8B5CF6?style=for-the-badge&labelColor=1A1B27" alt="Web: obicraft.eu" /></a>
-<a href="https://tienda.obicraft.eu"><img src="https://img.shields.io/badge/Tienda-tienda.obicraft.eu-8B5CF6?style=for-the-badge&labelColor=1A1B27" alt="Tienda: tienda.obicraft.eu" /></a>
-
-</div>
 
 ## 📊 Estadísticas
 
